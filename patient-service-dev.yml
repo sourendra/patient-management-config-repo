@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://patient-service-db:5432/db
+    username: admin_viewer
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: update
+  sql:
+    init:
+      mode: always
+
+billing:
+  service:
+    address: billing-service
+    grpc:
+      port: 9091
