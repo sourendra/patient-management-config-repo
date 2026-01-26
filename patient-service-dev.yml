@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: jdbc:postgresql://patient-service-db:5432/db
+    url: jdbc:postgresql://patient-service-db:5000/db
     username: admin_viewer
     password: password
   jpa:
