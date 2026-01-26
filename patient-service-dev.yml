@@ -15,3 +15,10 @@ billing:
     address: billing-service
     grpc:
       port: 9091
+
+server:
+  port: 8081
+
+logging:
+  level:
+    root: info
